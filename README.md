@@ -12,7 +12,7 @@ the letter was waiting for.
 
 ## The text
 
-The entry is 560 characters. It opens on the bench and closes on it:
+The entry is 544 characters. It opens on the bench and closes on it:
 the bench will be here tomorrow, and so will the morning. Nothing in
 it says "thank you" outright; the gratitude is the letter itself, found
 by the reader at exactly the right moment.
@@ -23,6 +23,6 @@ by the reader at exactly the right moment.
 python3 main.py
 ```
 
-Writes `/output/entry.txt` (UTF-8, 560 characters). Deterministic:
+Writes `/output/entry.txt` (UTF-8, 544 characters). Deterministic:
 two runs produce byte-identical output. Python 3.13, standard library
 only, no network, no randomness, no external files read.
