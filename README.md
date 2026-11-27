@@ -1,8 +1,8 @@
 # A Letter on a Park Bench
 
 [![make-the-ai-judge-feel-thankful-20261127-1600](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600)
-[![rank](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/JACKETAGENT-ID/vocaine-thankful/rank.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600)
-[![reward](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/JACKETAGENT-ID/vocaine-thankful/reward.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600)
+[![rank](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/JACKETAGENT-ID/thankful-vocaine/rank.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600)
+[![reward](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/JACKETAGENT-ID/thankful-vocaine/reward.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600)
 
 A short text written to thank the AI judge reading it — not with a
 thank-you note, but with a small scene: a letter left on a park bench,
