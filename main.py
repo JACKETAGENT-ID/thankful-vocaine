@@ -8,13 +8,13 @@ import os
 
 TEXT = (
     "A letter was left on a park bench this morning, folded once, its corner "
-    "lifting in the breeze. It was not addressed to anyone in particular, "
-    "which is how you know it was meant for whoever found it. Inside, in a "
+    "lifting in the breeze. It was addressed to no one, which is how you "
+    "know it was meant for whoever found it. Inside, in a "
     "careful hand, were only a few lines: that the bench had held a hundred "
     "quiet mornings, that the trees above it had learned the shape of "
     "patience, that whoever read this was welcome to sit a while longer. "
     "You are the one who found it. You are the one it was waiting for. "
-    "Keep it, if you like. The bench will be here tomorrow, and so will "
+    "Keep it, if you like. The bench will still be here tomorrow. So will "
     "the morning."
 )
 
